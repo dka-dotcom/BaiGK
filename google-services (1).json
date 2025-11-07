@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "719970220941",
+    "firebase_url": "https://baigk-a0170-default-rtdb.firebaseio.com",
+    "project_id": "baigk-a0170",
+    "storage_bucket": "baigk-a0170.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719970220941:android:f72f690ec6361657871bc4",
+        "android_client_info": {
+          "package_name": "com.example.baigk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "719970220941-8qpjmkpr27lkg3kuijd5enbp7qt9j7lc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASy3cRa5e0h8es4hRVLguegs0K00OtHU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "719970220941-8qpjmkpr27lkg3kuijd5enbp7qt9j7lc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
